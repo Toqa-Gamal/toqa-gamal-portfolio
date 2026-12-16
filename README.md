@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # ✦ Toqa Gamal Mohamed
 
@@ -48,6 +48,8 @@ My approach to testing:
 | Software Testing | Manual, Functional, Regression & Integration Testing |
 | Test Design      | BVA, Equivalence Partitioning, Decision Tables       |
 | Test Management  | Test Cases, Defect Reporting, Jira                   |
+| Automation       | Selenium WebDriver, TestNG, Maven, Page Object Model |
+| API Testing      | Postman, Swagger UI                                  |
 | RTL Verification | SystemVerilog, UVM, QuestaSim                        |
 | Coverage         | Functional & Code Coverage                           |
 | Debugging        | Bug Reproduction, Investigation & Verification       |
@@ -78,6 +80,9 @@ My approach to testing:
 ![Jira](https://img.shields.io/badge/Jira-C9829B?style=flat-square\&logo=jira\&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-C9829B?style=flat-square\&logo=postman\&logoColor=white)
 ![JUnit5](https://img.shields.io/badge/JUnit5-C9829B?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium-C9829B?style=flat-square\&logo=selenium\&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-C9829B?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-C9829B?style=flat-square\&logo=apachemaven\&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-C9829B?style=flat-square\&logo=mysql\&logoColor=white)
 ![Qt6](https://img.shields.io/badge/Qt6-C9829B?style=flat-square\&logo=qt\&logoColor=white)
 
@@ -85,7 +90,24 @@ My approach to testing:
 
 ## 🔬 Featured Projects
 
-### 01 — PCIe 5.0 Transaction Layer Verification
+### 01 — Banking Transaction System Testing
+
+**DEPI Graduation Project · Team "Bug Hunters" · Software Testing**
+
+A team-of-four testing project covering a Java banking application, the Demo Web Shop and the Pet API. I led the team, owned the Checkout, Order Confirmation and Engagement modules (REQ-09–11) and owned API testing.
+
+**Highlights**
+
+* Manual testing, Selenium automation, static testing and API testing
+* Java, Selenium WebDriver, TestNG, Maven & Page Object Model
+* Postman & Swagger UI for API validation
+* Jira test management and requirements traceability
+* Team results: 209 manual tests (88.5% pass) and 166 automated tests (71.1% pass)
+* [GitHub repository](https://github.com/Toqa-Gamal/Banking-Transaction-System-Testing-GP-Bug-Hunters-DEPI-Final-project)
+
+---
+
+### 02 — PCIe 5.0 Transaction Layer Verification
 
 **Graduation Project · Digital Design & Verification**
 
@@ -104,7 +126,7 @@ A team-based verification project focused on PCIe 5.0 Transaction Layer RX modul
 
 ---
 
-### 02 — Healthcare Clinic Booking Platform
+### 03 — Healthcare Clinic Booking Platform
 
 **Manual Software Testing · DEPI**
 
@@ -125,7 +147,7 @@ A requirements-based testing case study focused on healthcare appointment bookin
 
 ---
 
-### 03 — Movie Recommendation System
+### 04 — Movie Recommendation System
 
 **Java · JUnit 5 · Software Testing**
 
@@ -143,7 +165,7 @@ A Java-based project tested through black-box testing techniques.
 
 ---
 
-### 04 — Online Restaurant Management System
+### 05 — Online Restaurant Management System
 
 **ITI · Full Stack PHP**
 
@@ -185,9 +207,9 @@ This idea represents my approach to testing:
 
 <div align="center">
 
-|         **350+**        |        **95%+**        |         **37**        |       **4**       |
-| :---------------------: | :--------------------: | :-------------------: | :---------------: |
-| Movie System Test Cases | Reported PCIe Coverage | Healthcare Test Cases | Featured Projects |
+|         **350+**        |        **95%+**        |         **37**        |        **375**        |       **5**       |
+| :---------------------: | :--------------------: | :-------------------: | :-------------------: | :---------------: |
+| Movie System Test Cases | Reported PCIe Coverage | Healthcare Test Cases | Banking Team Tests    | Featured Projects |
 
 </div>
 
